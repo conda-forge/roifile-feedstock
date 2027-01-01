@@ -1,6 +1,6 @@
 {% set name = "roifile" %}
-{% set version = "2026.11.6" %}
-{% set sha256 = "ec82880c154ba1548c83b5bbc52db63ca94fcf73d4b601e5aea2e0ec5f1b3208" %}
+{% set version = "2027.1.1" %}
+{% set sha256 = "9a9585bd3ad8cc1b48744f248b8d7a610515dc0ecd239584432303198b95001e" %}
 {% set python_min = "3.12" %}
 
 package:
